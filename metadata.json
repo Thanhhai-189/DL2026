@@ -1,0 +1,6 @@
+{
+  "name": "Trắc nghiệm Điều lệnh 2026",
+  "description": "Ứng dụng kiểm tra trắc nghiệm điều lệnh quân đội, kỷ luật quân nhân và an toàn giao thông tối ưu cho điện thoại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
